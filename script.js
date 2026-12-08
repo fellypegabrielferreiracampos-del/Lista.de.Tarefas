@@ -1,6 +1,7 @@
 let tarefas = [];
 let filtroAtual = "todas";
-
+  let lista = document.getElementById("lista-tarefas");
+  console.log(lista);
 function adicionarTarefa() {
   const campo = document.getElementById("campo-tarefa");
   const texto = campo.value.trim();
@@ -9,6 +10,7 @@ function adicionarTarefa() {
 
   tarefas.push({ texto: texto, concluida: false });
   campo.value = "";
+  console.log(tarefas);
   mostrarTarefas();
 }
 
@@ -41,7 +43,8 @@ function mudarFiltro(filtro) {
 }
 
 function mostrarTarefas() {
-  const lista = document.getElementById("lista-tarefas");
+
+  console.log(lista, "kkk");
   lista.innerHTML = "";
 
   tarefas.forEach((tarefa, indice) => {
